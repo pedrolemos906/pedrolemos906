@@ -61,18 +61,9 @@
 <td width="500px" >
 <div align="justify">
 <p> 
-Profissional com experiência consolidada na área comercial e
-relacionamento com clientes, atuando por mais de 5 anos no setor
-financeiro. Durante minha trajetória, desenvolvi habilidades como
-comunicação, organização, análise de dados e gestão de carteira de
-clientes, além de experiência com treinamentos e suporte a
-parceiros de negócio.
-Atualmente, estou em transição para a área de Tecnologia da
-Informação, tenho vários cursos em programação, lógica
-de programação, versionamento com Git/GitHub e fundamentos de 
-desenvolvimento de software. Também possuo certificação CPA-10, 
-agregando visão de mercado financeiro.
-
+Profissional com experiência consolidada na área comercial e relacionamento com clientes, atuando por mais de 5 anos no setor financeiro. Durante minha trajetória, desenvolvi habilidades como comunicação, organização, análise de dados e gestão de carteira de clientes, além de experiência com treinamentos e suporte a parceiros de negócio. Atualmente, estou em transição para a área de Tecnologia da
+Informação. Etou cursando Sistemas de Informação na Puc-MINAS, tenho vários cursos em programação, lógica
+de programação, versionamento com Git/GitHub e fundamentos de desenvolvimento de software. Também possuo certificação CPA-10, agregando visão de mercado financeiro.
 </p>
 </div>
 </td>
