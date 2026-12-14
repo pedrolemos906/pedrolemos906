@@ -95,17 +95,17 @@ Profissional com mais de 5 anos de experiência no setor financeiro, com atuaç�
   </tr>
   <tr>
     <td align="center"><a href="https://www.python.org/" target="_blank"><img width="32" height="32" src="https://github.com/pedrolemos906/pedrolemos906/blob/main/img/python.png?raw=true"/></a></td>
-    <td align="center"><a href="https://docs.microsoft.com/pt-br/dotnet/csharp/" target="_blank"><img width="32" height="32" src="https://pedrolemos906.github.io/pedrolemos906/image/csharp.png?raw=true"/></a></td>
-    <td align="center"><a href="https://www.java.com/pt-BR/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/java.png?raw=true"/></a></td>
-    <td align="center"><a href="https://dotnet.microsoft.com/en-us/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/dotnet.png?raw=true"/></a></td>
-    <td align="center"><a href="https://www.w3schools.com/html/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/html.svg?raw=true"/></a></td>
-    <td align="center"><a href="https://www.w3schools.com/css/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/css.svg?raw=true"/></a></td>
-    <td align="center"><a href="https://www.w3schools.com/js/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/js.png?raw=true"/></a></td>
-    <td align="center"><a href="https://pt-br.reactjs.org/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/react.png?raw=true"/></a></td>
-    <td align="center"><a href="https://www.mysql.com/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/mysql.png?raw=true"/></a></td>
-    <td align="center"><a href="https://nodejs.org/en/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/nodejs.png?raw=true"/></a></td>
-    <td align="center"><a href="https://code.visualstudio.com/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/vs.png?raw=true"/></a></td>
-    <td align="center"><a href="https://code.visualstudio.com/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/vs.png?raw=true"/></a></td>
+    <td align="center"><a href="https://docs.microsoft.com/pt-br/dotnet/csharp/" target="_blank"><img width="32" height="32" src="https://github.com/pedrolemos906/pedrolemos906/blob/main/img/csharp.png?raw=true"/></a></td>
+    <td align="center"><a href="https://www.java.com/pt-BR/" target="_blank"><img width="32" height="32" src="https://github.com/pedrolemos906/pedrolemos906/blob/main/img/java.png?raw=true"/></a></td>
+    <td align="center"><a href="https://dotnet.microsoft.com/en-us/" target="_blank"><img width="32" height="32" src="https://github.com/pedrolemos906/pedrolemos906/blob/main/img/dotnet.png?raw=true"/></a></td>
+    <td align="center"><a href="https://www.w3schools.com/html/" target="_blank"><img width="32" height="32" src="https://github.com/pedrolemos906/pedrolemos906/blob/main/img/html.svg?raw=true"/></a></td>
+    <td align="center"><a href="https://www.w3schools.com/css/" target="_blank"><img width="32" height="32" src="https://github.com/pedrolemos906/pedrolemos906/blob/main/img/css.svg?raw=true"/></a></td>
+    <td align="center"><a href="https://www.w3schools.com/js/" target="_blank"><img width="32" height="32" src="https://github.com/pedrolemos906/pedrolemos906/blob/main/img/js.png?raw=true"/></a></td>
+    <td align="center"><a href="https://pt-br.reactjs.org/" target="_blank"><img width="32" height="32" src="https://github.com/pedrolemos906/pedrolemos906/blob/main/img/react.png?raw=true"/></a></td>
+    <td align="center"><a href="https://www.mysql.com/" target="_blank"><img width="32" height="32" src="https://github.com/pedrolemos906/pedrolemos906/blob/main/img/mysql.png?raw=true"/></a></td>
+    <td align="center"><a href="https://nodejs.org/en/" target="_blank"><img width="32" height="32" src="https://github.com/pedrolemos906/pedrolemos906/blob/main/img/nodejs.png?raw=true"/></a></td>
+    <td align="center"><a href="https://code.visualstudio.com/" target="_blank"><img width="32" height="32" src="https://github.com/pedrolemos906/pedrolemos906/blob/main/img/vs.png?raw=true"/></a></td>
+    <td align="center"><a href="https://flutter.dev/" target="_blank"><img width="32" height="32" src="https://github.com/pedrolemos906/pedrolemos906/blob/main/img/flutter.png?raw=true"/></a></td>
   </tr>
   <tr>
    <tr>
