@@ -66,7 +66,7 @@
 <td width="500px" >
 <div align="justify">
 <p> 
-Profissional com mais de 5 anos de experiência no setor financeiro, com atuação no Bradesco como Gerente Comercial, desenvolvendo habilidades em relacionamento com clientes, gestão comercial, suporte técnico e operacional, treinamento e resolução de problemas. Atualmente, sou estudante de Sistemas de Informação na PUC Minas, em transição de carreira para a área de Tecnologia da Informação. Possuo conhecimentos em C#, Python, Java, JavaScript, HTML, CSS, SQL e Git/GitHub, além de experiência acadêmica com projetos de desenvolvimento de software.
+Profissional com mais de 5 anos de experiência no setor financeiro, com atuação no Banco Bradesco S.A. como Gerente Comercial, desenvolvendo habilidades em relacionamento com clientes, gestão comercial, suporte técnico e operacional, treinamento e resolução de problemas. Atualmente, sou estudante de Sistemas de Informação na PUC Minas, em transição de carreira para a área de Tecnologia da Informação. Possuo conhecimentos em C#, Python, Java, JavaScript, HTML, CSS, SQL e Git/GitHub, além de experiência acadêmica com projetos de desenvolvimento de software.
 </p>
 </div>
 </td>
