@@ -47,6 +47,12 @@
 </div>
 
 -----
+
+<div align="justify">
+<i><b>Olá</b> :wave:, sou o <code>Pedro Lemos</code>, tenho 30 anos, moro em BH e sou estudande de SI. Atualmente sou <code>estágiario</code> na <a href="https://www.pucminas.br/" target="_blank">PUC Minas</a>.</i> :man_teacher: Confira meu portfólio: <a href="https://pedrolemos906.github.io/meu_blog/">Portifólio do Pedro</a>
+</div>
+
+-----
 <!--sobre mim-->
 <div>
 
@@ -60,9 +66,7 @@
 <td width="500px" >
 <div align="justify">
 <p> 
-Profissional com experiência consolidada na área comercial e relacionamento com clientes, atuando por mais de 5 anos no setor financeiro. Durante minha trajetória, desenvolvi habilidades como comunicação, organização, análise de dados e gestão de carteira de clientes, além de experiência com treinamentos e suporte a parceiros de negócio. Atualmente, estou em transição para a área de Tecnologia da
-Informação. Estou cursando Sistemas de Informação na Puc-MINAS, tenho vários cursos em programação, lógica
-de programação, versionamento com Git/GitHub e fundamentos de desenvolvimento de software. Também possuo certificação CPA-10, agregando visão de mercado financeiro.
+Profissional com mais de 5 anos de experiência no setor financeiro, com atuação no Bradesco como Gerente Comercial, desenvolvendo habilidades em relacionamento com clientes, gestão comercial, suporte técnico e operacional, treinamento e resolução de problemas. Atualmente, sou estudante de Sistemas de Informação na PUC Minas, em transição de carreira para a área de Tecnologia da Informação. Possuo conhecimentos em C#, Python, Java, JavaScript, HTML, CSS, SQL e Git/GitHub, além de experiência acadêmica com projetos de desenvolvimento de software.
 </p>
 </div>
 </td>
