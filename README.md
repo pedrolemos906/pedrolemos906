@@ -94,8 +94,8 @@ Profissional com mais de 5 anos de experiência no setor financeiro, com atuaç�
     <td align="center" colspan="12"></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://www.python.org/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/python.png?raw=true"/></a></td>
-    <td align="center"><a href="https://docs.microsoft.com/pt-br/dotnet/csharp/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/csharp.png?raw=true"/></a></td>
+    <td align="center"><a href="https://www.python.org/" target="_blank"><img width="32" height="32" src="https://github.com/pedrolemos906/pedrolemos906/blob/main/img/python.png?raw=true"/></a></td>
+    <td align="center"><a href="https://docs.microsoft.com/pt-br/dotnet/csharp/" target="_blank"><img width="32" height="32" src="https://pedrolemos906.github.io/pedrolemos906/image/csharp.png?raw=true"/></a></td>
     <td align="center"><a href="https://www.java.com/pt-BR/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/java.png?raw=true"/></a></td>
     <td align="center"><a href="https://dotnet.microsoft.com/en-us/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/dotnet.png?raw=true"/></a></td>
     <td align="center"><a href="https://www.w3schools.com/html/" target="_blank"><img width="32" height="32" src="https://joaopauloaramuni.github.io/image/html.svg?raw=true"/></a></td>
